@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>PlantHealth — Privacy Policy</title>
+<style>
+  :root {
+    --bg:#f9f8f6; --surface:#fff; --border:rgba(0,0,0,0.12);
+    --text:#1a1a18; --text-sec:#5f5e5a; --green:#0f6e56;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#1a1a18; --surface:#242422; --border:rgba(255,255,255,0.14);
+            --text:#f1f0ec; --text-sec:#b4b2a9; --green:#5dcaa5; }
+  }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--text);
+    font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',system-ui,sans-serif;
+    line-height:1.6; font-size:16px; }
+  main { max-width:720px; margin:0 auto; padding:32px 20px 64px; }
+  h1 { font-size:28px; margin:0 0 4px; }
+  h2 { font-size:19px; margin:28px 0 8px; color:var(--green); }
+  .updated { color:var(--text-sec); font-size:14px; margin-bottom:8px; }
+  a { color:var(--green); }
+  .card { background:var(--surface); border:0.5px solid var(--border);
+    border-radius:10px; padding:4px 18px 14px; margin-top:18px; }
+  ul { padding-left:20px; }
+  li { margin:6px 0; }
+  footer { margin-top:32px; color:var(--text-sec); font-size:14px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>PlantHealth — Privacy Policy</h1>
+  <p class="updated">Last updated: June 29, 2026</p>
+
+  <p>PlantHealth ("the app") helps you check the health of plants from a photo and
+  track their care over time. This policy explains what the app collects, how it is
+  used, and your choices. We keep it minimal on purpose.</p>
+
+  <div class="card">
+  <h2>What we collect</h2>
+  <ul>
+    <li><strong>Photos you submit for analysis.</strong> When you take or choose a
+      photo and tap Analyze, that image is sent for processing (see below).</li>
+    <li><strong>An anonymous device identifier.</strong> A random ID is generated and
+      stored on your device to apply usage limits and prevent abuse. It is not linked
+      to your name, email, or Apple ID.</li>
+    <li><strong>Plants you save.</strong> Plant names, scores, notes, and saved photos
+      in "My Garden" are stored <strong>locally on your device only</strong>.</li>
+  </ul>
+  <p>We do <strong>not</strong> collect your name, email, account, contacts, or precise
+  location. The app has no login.</p>
+  </div>
+
+  <h2>How your photos are used</h2>
+  <ul>
+    <li>Your photo is sent over an encrypted (HTTPS) connection to our processing
+      server, which forwards it to <strong>Anthropic</strong> (the Claude AI service)
+      solely to generate the health analysis you requested.</li>
+    <li>Our server does <strong>not</strong> retain your photo after the analysis is
+      returned.</li>
+    <li>Per Anthropic's API terms, images sent through the API are
+      <strong>not used to train AI models</strong>.</li>
+  </ul>
+
+  <h2>Third parties</h2>
+  <ul>
+    <li><strong>Anthropic</strong> — performs the AI image analysis.
+      See <a href="https://www.anthropic.com/legal/privacy">Anthropic's Privacy Policy</a>.</li>
+    <li><strong>Render</strong> — hosts our processing server that relays the request.</li>
+  </ul>
+  <p>We do not sell or share your data with advertisers, and there is no third-party
+  analytics or tracking in the app.</p>
+
+  <h2>Data retention &amp; deletion</h2>
+  <ul>
+    <li>Photos are processed transiently and are not stored on our server.</li>
+    <li>Plants and photos you save stay on your device until you delete them in the
+      app or uninstall the app, which removes all local data.</li>
+  </ul>
+
+  <h2>Health guidance disclaimer</h2>
+  <p>Health scores and care steps are <strong>AI-generated guidance based on a photo</strong>.
+  They can be wrong and are not a substitute for professional horticultural or arborist
+  advice. Follow suggestions at your own discretion; healthy results are not guaranteed.</p>
+
+  <h2>Children</h2>
+  <p>PlantHealth is not directed to children under 13 and does not knowingly collect
+  data from them.</p>
+
+  <h2>Changes</h2>
+  <p>We may update this policy; material changes will be reflected by the "Last updated"
+  date above.</p>
+
+  <footer>
+    <h2>Contact</h2>
+    <p>Questions about this policy? Email
+      <a href="mailto:siak.lin99@gmail.com">siak.lin99@gmail.com</a>.</p>
+  </footer>
+</main>
+</body>
+</html>
